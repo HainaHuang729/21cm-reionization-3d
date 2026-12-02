@@ -1,3 +1,11 @@
+> **Repository Merged & Archived (2026-12-02 · Public Portal Preserved)**  
+> This repository has been merged into **[`HainaHuang729/small-scale-power-21cm`](https://github.com/HainaHuang729/small-scale-power-21cm)**:
+> - The 3D/2D/1D WebGL viewer source, manifests, and science export/validation scripts now live under [`viewer-3d/`](https://github.com/HainaHuang729/small-scale-power-21cm/tree/main/viewer-3d).
+> - Generic GPU volume & 2D slice export tooling is tracked for upstream integration in `HainaHuang729/21cmCU`.
+> - This legacy repository is archived read-only while remaining **public** so its live GitHub Pages portal continues serving without interruption.
+
+---
+
 # 21cm 统一交互展示门户（3D / 2D / 1D）
 
 [工作总览](WORK_INDEX.md) · [文件索引](FILE_INDEX.md)
